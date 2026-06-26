@@ -1,0 +1,49 @@
+.badge {
+  background-color: #f3f4f6;
+  width: 103px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #1f2937;
+  font-size: 1.5rem;
+  padding: 2px 12px;
+}
+.badge.square {
+  border-radius: 10px;
+}
+.badge.pill {
+  border-radius: 20px;
+}
+.badge.red {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+.badge.yellow {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+.badge.green {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+.badge.green {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+.badge.blue {
+  background-color: #dbeafe;
+  color: #1e40af;
+}
+.badge.indigo {
+  background-color: #e0e7ff;
+  color: #3730a3;
+}
+.badge.purple {
+  background-color: #ede9fe;
+  color: #5b21b6;
+}
+.badge.pink {
+  background-color: #fce7f3;
+  color: #9d174d;
+}
