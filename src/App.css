@@ -4,18 +4,21 @@ body {
 }
 #root {
   width: 100%;
-  height: 100vh;
+  min-height: 100vh;
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  /* justify-content: center; */
   align-items: center;
 }
-#badge-container {
+#badge-container,
+#banner-container {
   width: 100%;
   max-width: 800px;
   display: flex;
   flex-direction: column;
   gap: 10px;
+  border-bottom: 1px solid black;
+  padding-bottom: 32px;
 }
 .square-badge,
 .pill-badge {
